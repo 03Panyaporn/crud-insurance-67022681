@@ -1,0 +1,62 @@
+//67022681
+### 
+// get all insurance companies
+GET http://localhost:3000/api/insurance
+
+
+###
+// get by id 1
+GET http://localhost:3000/api/insurance/1
+
+
+###
+// create new insurance company
+POST http://localhost:3000/api/insurance
+Content-Type: application/json
+
+{
+    "CompanyName" : "New Insurance Co.",
+    "Contact" : "123-456-7890",
+    "Email" : "New@gmail.com",
+    "Phone" : "987-654-3210",
+    "Address" : "123 New St, City, Country"
+}
+
+###
+// update insurance company with id 2
+PUT http://localhost:3000/api/insurance/2
+Content-Type: application/json
+
+{
+    "CompanyName" : "BBB Insurance Co.",
+    "Contact" : "0123-456-7890",
+    "Email" : "NewBBB@gmail.com",
+    "Phone" : "987-654-3210",
+    "Address" : "456 BBB St, City, Country"
+}
+
+### 
+// delete insurance company with id 3
+DELETE http://localhost:3000/api/insurance/3
+
+
+###
+// get กรณีที่ id ไม่มีในระบบ
+GET http://localhost:3000/api/insurance/999
+
+// create กรณีที่ข้อมูลไม่ครบ
+###
+POST http://localhost:3000/api/insurance
+Content-Type: application/json
+
+{
+    "CompanyName" : "Incomplete Insurance Co."
+}
+
+###
+// update กรณีที่ id ไม่มีในระบบ
+PUT http://localhost:3000/api/insurance/999
+
+### 
+// delete กรณีที่ id ไม่มีในระบบ
+DELETE http://localhost:3000/api/insurance/999
